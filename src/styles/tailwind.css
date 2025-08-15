@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Global Background Colors */
+    --global-bg-1: #c7f2e7;
+    --global-bg-2: #dbf8ca;
+    --global-bg-3: #D85D3A;
+    --global-bg-4: #f7cabd;
+    --global-bg-5: #f7efd5;
+    --global-bg-6: #f8f8f8;
+    --global-bg-7: #ffffff;
+
+    /* Global Text Colors */
+    --global-text-1: #161723;
+    --global-text-2: #414152;
+    --global-text-3: #ee6f4b;
+
+    /* Button Colors */
+    --button-bg-1: #ee6f4b;
+    --button-text-1: #ffffff;
+  }
+}
+
+@layer utilities {
+  /* Global Background */
+  .bg-global-1 {
+    background-color: var(--global-bg-1);
+  }
+  .bg-global-2 {
+    background-color: var(--global-bg-2);
+  }
+  .bg-global-3 {
+    background-color: var(--global-bg-3);
+  }
+  .bg-global-4 {
+    background-color: var(--global-bg-4);
+  }
+  .bg-global-5 {
+    background-color: var(--global-bg-5);
+  }
+  .bg-global-6 {
+    background-color: var(--global-bg-6);
+  }
+  .bg-global-7 {
+    background-color: var(--global-bg-7);
+  }
+
+  /* Global Text */
+  .text-global-1 {
+    color: var(--global-text-1);
+  }
+  .text-global-2 {
+    color: var(--global-text-2);
+  }
+  .text-global-3 {
+    color: var(--global-text-3);
+  }
+
+  /* Button */
+  .bg-button-1 {
+    background-color: var(--button-bg-1);
+  }
+  .text-button-1 {
+    color: var(--button-text-1);
+  }
+}
